@@ -1,0 +1,32 @@
+# Pipeline Configuration for Exoplanet Habitability AI
+
+# Data paths
+data:
+  raw_path: "data/raw/"
+  processed_path: "data/processed/"
+  external_path: "data/external/"
+
+# Model settings
+model:
+  type: "random_forest"
+  n_estimators: 100
+  max_depth: 10
+  random_state: 42
+
+# Feature engineering settings
+features:
+  scaling: "standard"
+  handle_missing: "median"
+
+# Training settings
+training:
+  test_size: 0.2
+  validation_size: 0.1
+  epochs: 100
+  batch_size: 32
+
+# Output settings
+output:
+  figures_path: "results/figures/"
+  reports_path: "results/reports/"
+  models_path: "models/trained_models/"
